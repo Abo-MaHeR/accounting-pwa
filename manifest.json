@@ -1,5 +1,5 @@
 {
-  "name": "البرنامج المحاسبي 1.0.90",
+  "name": "1.0.90 البرنامج المحاسبي",
   "short_name": "المحاسبي",
   "description": "نظام محاسبي يومي لإدارة الصندوق والمطابقة النقدية والتمويل وشام كاش",
   "start_url": "./accounting%20app%201.0.90%20Mobile.html",
@@ -12,8 +12,14 @@
   "theme_color": "#1e3a8a",
   "icons": [
     {
-      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Crect width='120' height='120' rx='26' fill='%230d234a'/%3E%3Cpath d='M36 66V54H30L42 40L54 54H48V66H36Z' fill='%23284b8a'/%3E%3Cpath d='M54 66V46H48L60 32L72 46H66V66H54Z' fill='%23284b8a'/%3E%3Cpath d='M72 66V42H66L78 28V42H72V66Z' fill='%23284b8a'/%3E%3Cpath d='M78 28L90 42H84V66H78V28Z' fill='%231fc17b'/%3E%3Crect x='36' y='71' width='22' height='4.5' rx='1.2' fill='%231fc17b'/%3E%3Crect x='62' y='71' width='22' height='4.5' rx='1.2' fill='%231fc17b'/%3E%3Crect x='36' y='79' width='22' height='4.5' rx='1.2' fill='%231fc17b'/%3E%3Crect x='62' y='79' width='22' height='4.5' rx='1.2' fill='%231fc17b'/%3E%3Crect x='36' y='87' width='22' height='4.5' rx='1.2' fill='%231fc17b'/%3E%3Crect x='62' y='87' width='22' height='4.5' rx='1.2' fill='%231fc17b'/%3E%3Ccircle cx='27' cy='75' r='4.2' fill='none' stroke='%23284b8a' stroke-width='2.6'/%3E%3Ccircle cx='27' cy='87' r='4.2' fill='none' stroke='%23284b8a' stroke-width='2.6'/%3E%3Ccircle cx='93' cy='75' r='4.2' fill='none' stroke='%23284b8a' stroke-width='2.6'/%3E%3Ccircle cx='93' cy='87' r='4.2' fill='none' stroke='%23284b8a' stroke-width='2.6'/%3E%3C/svg%3E",
-      "sizes": "192x192 512x512",
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='36' fill='%231e3a8a'/%3E%3Ctext x='96' y='118' font-size='84' text-anchor='middle' fill='%23ffffff' font-family='sans-serif'%3E%D8%B3%3C/text%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='96' fill='%231e3a8a'/%3E%3Ctext x='256' y='315' font-size='220' text-anchor='middle' fill='%23ffffff' font-family='sans-serif'%3E%D8%B3%3C/text%3E%3C/svg%3E",
+      "sizes": "512x512",
       "type": "image/svg+xml",
       "purpose": "any maskable"
     }
